@@ -7,7 +7,6 @@
     --blue: #66b9e8;
     --panel: rgba(15, 35, 57, .72);
     --line: rgba(174, 211, 241, .11);
-    --font-body: 'DM Sans', sans-serif;
     --font-display: 'Manrope', sans-serif;
 }
 
@@ -27,7 +26,6 @@ body {
     overflow-x: hidden;
     background: #071526;
     color: var(--ink);
-    font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
     transition: background-color 1.8s ease;
 }
@@ -267,7 +265,7 @@ a {
 .page-shell {
     position: relative;
     z-index: 1;
-    width: min(1120px, calc(100% - 64px));
+    width: min(1220px, calc(100% - 64px));
     margin: 0 auto;
 }
 
@@ -363,6 +361,7 @@ a {
 
 .live-indicator > span,
 .time-dot {
+    transform: translateX(60px);
     width: 6px;
     height: 6px;
     border-radius: 50%;
@@ -732,6 +731,7 @@ a {
 }
 
 .local-time {
+    height: 2px;
     gap: 8px;
     color: #a1b6ca;
     font-size: 11px;
@@ -919,7 +919,6 @@ a {
 }
 
 .hero-bottom {
-    min-height: 78px;
     justify-content: space-between;
     border-top: 1px solid rgba(190, 218, 238, .12);
 }
